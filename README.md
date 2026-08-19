@@ -5,9 +5,11 @@ Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 
 <div align="center">
 
-# **Front & Back End Engineer / UX-UI Designer**
+# **Front Engineer / UX-UI Designer**
 
+Next.js / Flutter フロントエンドを主に行っています。<br>
 とにかく「作る」ことが好き。<br>
+私立大学の教務システムSaaSの要件定義、UI/UX、実装すべてを主導。<br>
 個人開発を含めてアプリ開発・サーバー運用・自動化・ゲーム制作などを行ってきました。
 
 </div>
@@ -16,16 +18,8 @@ Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 
 <p align="left">
   <a href="https://github.com/nakamura-johnielo/my_dic">
-    <img src="https://cdn.simpleicons.org/github/7F7F7F" width="18" alt="GitHub"/>&nbsp;My Dic (Repo)
+    <img src="https://cdn.simpleicons.org/github/7F7F7F" width="18" alt="GitHub"/>&nbsp;My Dic (Flutter project repository)
   </a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://my-dic-flutter-portfolio.firebaseapp.com/">
-    <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="18" alt="Firebase"/>&nbsp;My Dic (Demo)
-  </a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://nakamura-johnielo-portfolio.vercel.app/">
-    <img src="https://cdn.simpleicons.org/vercel/7F7F7F" width="18" alt="Vercel"/>&nbsp;Portfolio
-  </a>(開発中...)
 </p>
 
 ---
@@ -40,10 +34,15 @@ Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 
 ## Featured Projects
 
+### 私立大学教務向けSaaS
+
+- Stack: Next.js / Dexie / zustand
+- Notes: 要件定義・UI/UXデザイン・実装に至る全工程を単独で主導
+
 ### My Dic — スペイン語学習アプリ
 
-- Links: [Repo](https://github.com/nakamura-johnielo/my_dic) / [Demo](https://my-dic-flutter-portfolio.firebaseapp.com/)
-- Stack: Flutter / Firebase / SQLite
+- Links: [Repo](https://github.com/nakamura-johnielo/my_dic) / ~~[Demo]()~~
+- Stack: Flutter / Riverpod / Drift  / Firebase / SQLite
 - Notes: デバイス間リアルタイム同期、ログイン機能
 
 ### Self-hosted Server — 個人サーバー運用
@@ -51,28 +50,6 @@ Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 - Platform: Google Cloud Compute Engine
 - Infra: Docker / Domain / HTTPS
 - Notes: メモアプリ連携など、リアルタイム同期用途で運用
-
-### Portfolio Site
-
-- Link: https://nakamura-johnielo-portfolio.vercel.app/
-- Stack: Next.js
-- Status: 開発中（一部掲載）
-
-### Others
-
-<details>
-  <summary>Open</summary>
-
-- **CLI tools**: クリーンアーキテクチャの雛形生成 / 画像一括書き出し / PDF・画像関連
-- **Apps**: Android キーボード / Android 辞書 / ファイルコンバータ / Python 自動化ツール
-- **Web 練習**:
-  - https://nakamura-johnielo.github.io/men-dofu-website/
-  - https://vape-shop-demo-darktheme.vercel.app/
-  - https://vape-shop-demo.vercel.app/
-  - https://leones-manager-app.vercel.app/
-  - https://unbirthday-color.vercel.app/
-
-</details>
 
 ---
 
@@ -88,7 +65,7 @@ Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 ### デザインファーム (2024–2025)
 
 - グラフィック / UX-UI デザイナー
-- アプリの UX/UI 設計、社内業務の自動化、Slack 連携
+- 売り上げ数千億円規模の企業が提供するSaaSのUI/UX設計に参画
 
 ### ペット系ベンチャー企業 (2023–)
 

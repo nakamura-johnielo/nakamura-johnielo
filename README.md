@@ -3,32 +3,37 @@ Profile README (GitHub renders this repository's README on your profile)
 Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 -->
 
-<div align="center">
+<div >
 
 # **Front Engineer / UX-UI Designer**
 
-Next.js / Flutter フロントエンドを主に行っています。<br>
-とにかく「作る」ことが好き。<br>
-私立大学の教務システムSaaSの要件定義、UI/UX、実装すべてを主導。<br>
-個人開発を含めてアプリ開発・サーバー運用・自動化・ゲーム制作などを行ってきました。
+🖥フロントエンド： Next.js / Flutter <br>
+🎨デザイン&emsp;&emsp;&emsp;： UXUI / バナー<br>
 
+個人開発を含め、アプリ開発・サーバー運用・自動化・ゲーム制作などを行ってきました。<br>
+自分の「妄想を見える形にする」のと「その道中」が好きです。<br>
+AWS・アルゴリズムなど勉強中...🚀<br>
 </div>
 
 ## Quick Links
-
+ 
 <p align="left">
-  <a href="https://github.com/nakamura-johnielo/my_dic">
-    <img src="https://cdn.simpleicons.org/github/7F7F7F" width="18" alt="GitHub"/>&nbsp;My Dic (Flutter project repository)
+  <a href="https://portfolio.sawashima.org/">
+    デザイナー ポートフォリオ（PDF）
   </a>
 </p>
 
----
+<p align="left">
+  <a href="https://github.com/nakamura-johnielo/my_dic">
+   My Dic (Flutter project repository)
+  </a>
+</p>
 
-## Highlights
-
-- アプリの UX/UI 設計と実装（Flutter / Web）
-- Google Cloud Compute Engine + Docker でのサーバー運用（独自ドメイン・HTTPS）
-- Python / AI を使った業務自動化（スクリプト・ツール化）
+<p align="left">
+  <a href="https://github.com/nakamura-johnielo/University-SaaS">
+   大学SaaS 技術概要説明 
+  </a>
+</p>
 
 ---
 

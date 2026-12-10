@@ -5,11 +5,11 @@ Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 
 <div >
 
-# **Front Engineer / UX-UI Designer**
+# **Software Engineer / UX-UI Designer**
 
-🖥フロントエンド： Next.js / Flutter <br>
-🖥バックエンド&emsp;： Docker / GCP / cloudflare / python / node<br>
-🎨デザイン&emsp;&emsp;&emsp;： UXUI / バナー<br>
+🖥クライアントサイド&emsp;&emsp;： Next.js / Flutter <br>
+🖥バックエンド・クラウド： Docker / GCP / Cloudflare / Python / Node.js<br>
+🎨デザイン&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;： UXUI / バナー<br>
 
 個人開発を含め、アプリ開発・サーバー運用・自動化・ゲーム制作などを行ってきました。<br>
 自分の「妄想を見える形にする」のと「その道中」が好きです。<br>

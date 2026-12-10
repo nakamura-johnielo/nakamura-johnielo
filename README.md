@@ -40,6 +40,12 @@ AWS・アルゴリズムなど勉強中...🚀<br>
 
 ## Featured Projects
 
+
+### 言語学習アプリ
+- Stack: Flutter / Cloudflare / SQLite / AdMob / OpenAI / Jev 
+- Notes: AIを用いた言語学習サービス。2027年1月にリリースを予定。競合調査、コスト戦略などビジネス面でも力を入れている。
+
+
 ### 私立大学教務向けSaaS
 
 - Stack: Next.js / Dexie / zustand
@@ -51,12 +57,11 @@ AWS・アルゴリズムなど勉強中...🚀<br>
 - Stack: Flutter / Riverpod / Drift  / Firebase / SQLite
 - Notes: デバイス間リアルタイム同期、ログイン機能
 
-### Self-hosted Server — 個人サーバー運用
+### 個人サーバー運用
 
-- Platform: Google Cloud Compute Engine
-- Infra: Docker / Domain / HTTPS
+- Stack: DCP / Docker / Python
 - Notes: メモアプリ連携など、リアルタイム同期用途で運用
-
+  
 ---
 
 ## Skills

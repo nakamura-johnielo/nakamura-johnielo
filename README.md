@@ -8,7 +8,7 @@ Tip: Keep layout mobile-friendly (avoid wide multi-column tables).
 # **Front Engineer / UX-UI Designer**
 
 🖥フロントエンド： Next.js / Flutter <br>
-🖥バックエンド&emsp;： Docker / GCP / cloudflare <br>
+🖥バックエンド&emsp;： Docker / GCP / cloudflare / python / node<br>
 🎨デザイン&emsp;&emsp;&emsp;： UXUI / バナー<br>
 
 個人開発を含め、アプリ開発・サーバー運用・自動化・ゲーム制作などを行ってきました。<br>
